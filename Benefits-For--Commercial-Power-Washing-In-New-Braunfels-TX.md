@@ -1,5 +1,5 @@
 
-At first glance, it can appear that washing the water is exactly the same as washing the air. There tend to be some minor differences between the two, however, on digging deeper. But it helps to better <b><a href="https://sparklewash.com/tworivers/commercial-power-washing/">this page</a><b\>understand the basics behind high-pressure water washing and what a high-pressure washer is for before we get into the nuances of the difference.
+At first glance, it can appear that washing the water is exactly the same as washing the air. There tend to be some minor differences between the two, however, on digging deeper. But it helps to better <b><a href="https://sparklewash.com/tworivers/commercial-power-washing/">this page</a><\b>understand the basics behind high-pressure water washing and what a high-pressure washer is for before we get into the nuances of the difference.
 
 ![commercial power washing 2](https://www.1stalarmpressurewashing.com/wp-content/uploads/2018/08/building-pressure-washing.jpeg)
 
